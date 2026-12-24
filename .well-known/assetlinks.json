@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.birthdays.app",
+      "sha256_cert_fingerprints": [
+        "A4:3A:E4:84:EF:E3:43:69:02:17:A7:4A:FA:CE:9B:23:90:84:42:CC:FB:03:0C:56:E4:68:7D:36:F8:30:B6:7E"
+      ]
+    }
+  }
+]
